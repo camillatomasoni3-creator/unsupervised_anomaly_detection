@@ -8,7 +8,8 @@
 
 ## Project Description
 
-This project applies unsupervised learning techniques for anomaly detection on the **Hypothyroidism Dataset**. The dataset contains both continuous (float, in range [0,1]) and boolean features, requiring a mixed-type distance measure throughout the analysis.
+The goal of this project is to identify anomalous patients within a hypothyroidism dataset using unsupervised learning techniques. Since no ground-truth labels are available for the anomalies, the problem is framed as unsupervised anomaly detection: algorithms assign an anomaly score to each data point, and thresholding strategies are then used to separate normal from anomalous samples.
+The clinical motivation is to detect patients whose combination of thyroid-related measurements deviates significantly from the majority of the population, which may correspond to pathological conditions or measurement errors. The dataset contains 7200 patient records described by 21 features of mixed type — both continuous (float, in range [0,1]) physiological measurements and boolean clinical indicators, requiring a mixed-type distance measure throughout the analysis.
 
 ---
 
